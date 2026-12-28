@@ -1,0 +1,28 @@
+item,support,is_noise
+Dog Toy,0.25375,False
+Pet Shampoo,0.24875,False
+Flea & Tick Treatment,0.24825,False
+Pet Carrier,0.24375,False
+Cat Food,0.151,False
+Cat Scratching Post,0.15025,False
+Cat Toy,0.14575,False
+Cat Litter,0.1445,False
+Dog Food,0.1365,False
+Poop Bags,0.135,False
+Dog Treats,0.13425,False
+Puppy Training Pads,0.1335,False
+Dog Leash,0.1295,False
+Dog Bed,0.129,False
+Greeting Card,0.11075,True
+Paper Towels,0.10575,True
+Bottled Water,0.104,True
+Coffee,0.10375,True
+Batteries,0.10075,True
+Laundry Detergent,0.1005,True
+Snack Chips,0.1,True
+Gift Wrap,0.09825,True
+Light Bulbs,0.09775,True
+Aquarium Filter,0.08475,False
+Fish Food,0.08325,False
+Bird Seed,0.07625,False
+Bird Cage,0.07525,False
